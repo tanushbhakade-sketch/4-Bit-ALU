@@ -1,4 +1,4 @@
-`timescale 100ns / 1ps
+`timescale 1ns / 1ps
 
 module ALU_4bit(
     input  [3:0] a, b,
