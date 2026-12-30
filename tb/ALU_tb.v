@@ -1,4 +1,4 @@
-`timescale 100ns / 1ps
+`timescale 1ns / 1ps
 `include "ALU_4bit.v"
 
 module ALU_4bit_tb;
